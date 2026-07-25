@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frenchy Food Pizza | Fresh & Hot Artisanal Pizzas</title>
+    <meta name="description" content="Order fresh, hot, and delicious pizzas from Frenchy Food Pizza. Explore our menu, special offers, and local branches in Mumbai and Pune.">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <img src="ffp.png" alt="Frenchy Food Pizza Logo" class="logo-img">
+                <span class="logo-text">Frenchy Food <span>Pizza</span></span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#offers" class="nav-link">Offers</a></li>
+                    <li><a href="#menu" class="nav-link">Menu</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#branches" class="nav-link">Branches</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="cart-btn" id="cart-toggle" aria-label="Open Shopping Cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-count" id="cart-count">0</span>
+                </button>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="badge"><i class="fa-solid fa-fire"></i> Hot & Fresh Pizza</span>
+                    <h1 class="hero-title">Handcrafted Perfection In Every <span>Single Slice</span></h1>
+                    <p class="hero-description">Experience the rich taste of fresh mozzarella, authentic tomato sauce, and locally sourced ingredients baked in a traditional oven.</p>
+                    <div class="hero-cta">
+                        <a href="#menu" class="btn btn-primary"><i class="fa-solid fa-utensils"></i> Order Now</a>
+                        <a href="#offers" class="btn btn-secondary"><i class="fa-solid fa-tag"></i> View Offers</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80" alt="Delicious Hot Pepperoni Pizza" loading="eager">
+                    <div class="hero-floating-badge">
+                        <i class="fa-solid fa-star"></i>
+                        <div>
+                            <strong>4.9 / 5.0</strong>
+                            <span>Over 2,000+ Happy Foodies</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Offers Section -->
+        <section id="offers" class="section offers-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Special <span>Offers</span></h2>
+                    <p>Exclusive deals baked just for you today</p>
+                </div>
+                <div class="offers-grid">
+                    <div class="offer-card">
+                        <div class="offer-tag">50% OFF</div>
+                        <div class="offer-content">
+                            <h3>Super Combo Tuesday</h3>
+                            <p>Buy 1 Large Gourmet Pizza and get 50% OFF on any Garlic Bread & Beverage combo.</p>
+                            <a href="#menu" class="btn btn-sm btn-primary">Claim Offer</a>
+                        </div>
+                    </div>
+                    <div class="offer-card highlight">
+                        <div class="offer-tag">FREE DELIVERY</div>
+                        <div class="offer-content">
+                            <h3>Weekend Party Feast</h3>
+                            <p>Orders above ₹799 qualify for Instant Free Delivery + complimentary Choco Lava Cake.</p>
+                            <a href="#menu" class="btn btn-sm btn-light">Order Feast</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Menu Section -->
+        <section id="menu" class="section menu-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Our <span>Delicious Menu</span></h2>
+                    <p>Explore our wide selection of fresh, hot meals</p>
+                </div>
+
+                <!-- Category Tabs -->
+                <div class="category-tabs" id="category-tabs">
+                    <button class="tab-btn active" data-category="all">All Items</button>
+                    <button class="tab-btn" data-category="pizza">Pizza</button>
+                    <button class="tab-btn" data-category="burger">Burger</button>
+                    <button class="tab-btn" data-category="pasta">Pasta</button>
+                    <button class="tab-btn" data-category="garlic-bread">Garlic Bread</button>
+                    <button class="tab-btn" data-category="beverages">Beverages</button>
+                    <button class="tab-btn" data-category="desserts">Desserts</button>
+                </div>
+
+                <!-- Menu Cards Grid -->
+                <div class="menu-grid" id="menu-grid">
+                    <!-- Dynamic rendering via script.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. About Section -->
+        <section id="about" class="section about-section">
+            <div class="container about-container">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=800&q=80" alt="Pizza Chef Preparing Fresh Dough">
+                </div>
+                <div class="about-content">
+                    <span class="sub-title">Our Story</span>
+                    <h2>Crafting Pizza Passion Since 2018</h2>
+                    <p>At <strong>Frenchy Food Pizza</strong>, we believe great food brings people together. What started as a passion project for wood-fired artisanal crusts has now grown into Mumbai's favorite pizza destination.</p>
+                    <p>We source 100% real dairy mozzarella, mix our signature herb tomato sauce daily, and slow-proof our dough for 24 hours to deliver that crisp yet chewy texture you love.</p>
+                    
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <i class="fa-solid fa-leaf"></i>
+                            <div>
+                                <h4>100% Fresh</h4>
+                                <p>Daily prepped herbs & veggies</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fa-solid fa-truck-fast"></i>
+                            <div>
+                                <h4>30-Min Delivery</h4>
+                                <p>Hot & fresh to your doorstep</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Customer Reviews -->
+        <section class="section reviews-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>What Our <span>Foodies Say</span></h2>
+                    <p>Real ratings from our valuable community</p>
+                </div>
+                <div class="reviews-grid">
+                    <div class="review-card">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="review-text">"The Cheesy Garlic Bread and Frenchy Special Pepperoni Pizza are out of this world! Crisp crust and super generous cheese."</p>
+                        <div class="reviewer">
+                            <div class="avatar">RP</div>
+                            <div>
+                                <strong>Rohan Patel</strong>
+                                <span>Pune Branch Customer</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="review-text">"Super fast delivery in Mumbai! Pizza arrived steaming hot. The WhatsApp ordering process was smooth and hassle-free."</p>
+                        <div class="reviewer">
+                            <div class="avatar">PP</div>
+                            <div>
+                                <strong>Pooja Prajapati</strong>
+                                <span>Mumbai Branch Customer</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Branch Locations Section -->
+        <section id="branches" class="section branches-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Visit Our <span>Branches</span></h2>
+                    <p>Dine-in or order pickup at your nearest Frenchy Food outlet</p>
+                </div>
+                <div class="branches-grid">
+                    <!-- Pune Branch -->
+                    <div class="branch-card">
+                        <div class="branch-header">
+                            <i class="fa-solid fa-store"></i>
+                            <h3>Pune Branch</h3>
+                        </div>
+                        <div class="branch-body">
+                            <p><i class="fa-solid fa-location-dot"></i> 📍 Koregaon Park, Pune, Maharashtra</p>
+                            <p><i class="fa-solid fa-phone"></i> +91 XXXXX XXXXX</p>
+                            <p><i class="fa-solid fa-clock"></i> 11:00 AM - 11:00 PM (Daily)</p>
+                        </div>
+                        <div class="branch-footer">
+                            <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-full">
+                                <i class="fa-solid fa-map-location-dot"></i> View on Google Maps
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Mumbai Branch -->
+                    <div class="branch-card">
+                        <div class="branch-header">
+                            <i class="fa-solid fa-store"></i>
+                            <h3>Mumbai Branch</h3>
+                        </div>
+                        <div class="branch-body">
+                            <p><i class="fa-solid fa-location-dot"></i> 📍 Bandra West, Mumbai, Maharashtra</p>
+                            <p><i class="fa-solid fa-phone"></i> +91 XXXXX XXXXX</p>
+                            <p><i class="fa-solid fa-clock"></i> 11:00 AM - 11:30 PM (Daily)</p>
+                        </div>
+                        <div class="branch-footer">
+                            <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-full">
+                                <i class="fa-solid fa-map-location-dot"></i> View on Google Maps
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Quick Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <div class="contact-box">
+                    <div class="contact-info">
+                        <h2>Get In Touch With Us</h2>
+                        <p>Have questions, bulk catering orders, or feedback? Contact us instantly via Call, Email, or WhatsApp.</p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <i class="fa-solid fa-phone"></i>
+                                <div>
+                                    <span>Phone Call</span>
+                                    <strong>+91 XXXXX XXXXX</strong>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fa-solid fa-envelope"></i>
+                                <div>
+                                    <span>Email Us</span>
+                                    <strong>contact@restaurant.com</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="action-buttons">
+                            <a href="tel:+91 XXXXX XXXXX" class="btn btn-primary"><i class="fa-solid fa-phone-flip"></i> Call Now</a>
+                            <a href="https://wa.me/+91 XXXXX XXXXX" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                                <i class="fa-brands fa-whatsapp"></i> WhatsApp Order
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 5. Cart Drawer Modal -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping Cart Drawer">
+        <div class="cart-header">
+            <h3><i class="fa-solid fa-bag-shopping"></i> Your Cart</h3>
+            <button class="cart-close" id="cart-close" aria-label="Close Cart"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        
+        <div class="cart-items" id="cart-items">
+            <!-- Dynamic items rendered in script.js -->
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-summary">
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="cart-subtotal">₹0</span>
+                </div>
+                <div class="summary-row">
+                    <span>Delivery Fee</span>
+                    <span class="free-text">FREE</span>
+                </div>
+                <div class="summary-row total-row">
+                    <span>Grand Total</span>
+                    <span id="cart-total">₹0</span>
+                </div>
+            </div>
+            <button class="btn btn-primary btn-full" id="checkout-btn"><i class="fa-brands fa-whatsapp"></i> Checkout via WhatsApp</button>
+        </div>
+    </aside>
+
+    <!-- 8. Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="#home" class="logo">
+                    <span class="logo-icon"><i class="fa-solid fa-pizza-slice"></i></span>
+                    <span class="logo-text">frenchy <span>food</span></span>
+                </a>
+                <p>Serving artisanal hot pizzas, crispy garlic breads, burgers, and delicious desserts in Maharashtra.</p>
+                
+                <!-- 6. Social Media Links -->
+                <div class="social-links">
+                    <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://wa.me/+91 XXXXX XXXXX" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#offers">Special Offers</a></li>
+                    <li><a href="#menu">Our Menu</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#branches">Branches</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Our Outlets</h4>
+                <ul class="footer-info">
+                    <li><strong>Mumbai:</strong> 📍 Bandra West, Mumbai, Maharashtra</li>
+                    <li><strong>Pune:</strong> 📍 Koregaon Park, Pune, Maharashtra</li>
+                    <li><i class="fa-solid fa-clock"></i> Open: 11:00 AM - 11:30 PM</li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Contact Info</h4>
+                <ul class="footer-info">
+                    <li><i class="fa-solid fa-phone"></i> +91 XXXXX XXXXX</li>
+                    <li><i class="fa-solid fa-envelope"></i>contact@restaurant.com</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container copyright">
+                <p>&copy; 2026 frenchy food. All Rights Reserved.</p>
+                
+                <p class="credit">Demo Website Designed & Developed by Dhruvil</p>
+            </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
